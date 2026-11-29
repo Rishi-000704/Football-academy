@@ -1,0 +1,4 @@
+{
+  "$comment": "OPTIONAL. Copy to vercel.json in a tiny separate Vercel project (not this repo's root) and replace the destination. Vercel then only forwards every request to the Railway app, which still holds the app and the database. Read docs/RAILWAY_VERCEL.md section 5 first.",
+  "rewrites": [{ "source": "/(.*)", "destination": "https://REPLACE-WITH-YOUR-RAILWAY-DOMAIN/$1" }]
+}
