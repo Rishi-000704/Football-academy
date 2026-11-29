@@ -304,6 +304,16 @@ export function PortalReports({
             )}
           </select>
           {!parent && (
+            <button
+              type="button"
+              className="button secondary reports-prepare"
+              onClick={openEditor}
+            >
+              <FileText size={16} aria-hidden="true" />
+              Prepare &amp; review monthly report
+            </button>
+          )}
+          {!parent && (
             <details className="reports-tools">
               <summary>More report tools</summary>
               <div>

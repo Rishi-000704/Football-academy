@@ -687,3 +687,10 @@
     padding: 22px 16px;
   }
 }
+
+.reports-workspace .reports-prepare {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  white-space: nowrap;
+}
